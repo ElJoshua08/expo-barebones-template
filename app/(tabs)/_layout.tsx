@@ -26,22 +26,6 @@ export default function TabsLayout() {
           tabBarIcon: ({ color, size }) => <Ionicons name="home" size={size} color={color} />,
         }}
       />
-
-      <Tabs.Screen
-        name="nearby"
-        options={{
-          title: 'Cercanas',
-          tabBarIcon: ({ color, size }) => <Ionicons name="location" size={size} color={color} />,
-        }}
-      />
-
-      <Tabs.Screen
-        name="profile"
-        options={{
-          title: 'Perfil',
-          tabBarIcon: ({ color, size }) => <Ionicons name="person" size={size} color={color} />,
-        }}
-      />
     </Tabs>
   );
 }

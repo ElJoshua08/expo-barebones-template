@@ -16,7 +16,7 @@ export const useThemeStore = create<ThemeStore>()(
       setPreference: (preference) => set({ preference }),
     }),
     {
-      name: 'better-torrebus-theme',
+      name: '__APP_SLUG_THEME__',
       storage: createJSONStorage(() => AsyncStorage),
     }
   )
