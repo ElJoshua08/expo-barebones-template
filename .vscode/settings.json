@@ -1,0 +1,15 @@
+{
+  "js/ts.tsdk.path": "node_modules\\typescript\\lib",
+  "files.watcherExclude": {
+    "**/node_modules/**": true,
+    "**/.expo/**": true
+  },
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/.expo": true
+  },
+  "js/ts.tsserver.maxMemory": 12288,
+  "editor.quickSuggestions": {
+    "strings": false
+  }
+}

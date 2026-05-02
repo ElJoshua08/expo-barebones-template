@@ -1,0 +1,50 @@
+{
+  // TODO: change logo or icon
+  "expo": {
+    "scheme": "better-torrebus",
+    "name": "Better Torrebus",
+    "slug": "better-torrebus",
+    "version": "1.0.0",
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png"
+    },
+    "experiments": {
+      "tsconfigPaths": true
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow $(PRODUCT_NAME) to use your location."
+        }
+      ]
+    ],
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/adaptive-icon.png",
+      "resizeMode": "cover",
+      "backgroundColor": "#1A7A5E"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.el-joshua.bettertorrebus"
+    },
+    "android": {
+      "versionCode": 8,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1A7A5E",
+        "package": "com.joshua.bettertorrebus"
+      },
+      "package": "com.el_joshua.bettertorrebus"
+    },
+    "extra": {
+      "router": {},
+      "eas": {}
+    }
+  }
+}

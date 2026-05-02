@@ -1,0 +1,57 @@
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/preflight.css' layer(base);
+@import 'tailwindcss/utilities.css';
+@import 'nativewind/theme';
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-info: var(--info);
+
+  /* Arrival states */
+  --color-arrival-now-bg: var(--arrival-now-bg);
+  --color-arrival-now-fg: var(--arrival-now-fg);
+  --color-arrival-soon-bg: var(--arrival-soon-bg);
+  --color-arrival-soon-fg: var(--arrival-soon-fg);
+  --color-arrival-far-bg: var(--arrival-far-bg);
+  --color-arrival-far-fg: var(--arrival-far-fg);
+
+  /* Line colors */
+  --color-line-l1-bg: var(--line-l1-bg);
+  --color-line-l1-fg: var(--line-l1-fg);
+  --color-line-l1-border: var(--line-l1-border);
+  --color-line-l2-bg: var(--line-l2-bg);
+  --color-line-l2-fg: var(--line-l2-fg);
+  --color-line-l2-border: var(--line-l2-border);
+  --color-line-l3-bg: var(--line-l3-bg);
+  --color-line-l3-fg: var(--line-l3-fg);
+  --color-line-l3-border: var(--line-l3-border);
+  --color-line-l4-bg: var(--line-l4-bg);
+  --color-line-l4-fg: var(--line-l4-fg);
+  --color-line-l4-border: var(--line-l4-border);
+  --color-line-l5-bg: var(--line-l5-bg);
+  --color-line-l5-fg: var(--line-l5-fg);
+  --color-line-l5-border: var(--line-l5-border);
+  --color-line-l6-bg: var(--line-l6-bg);
+  --color-line-l6-fg: var(--line-l6-fg);
+  --color-line-l6-border: var(--line-l6-border);
+}
